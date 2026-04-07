@@ -1,0 +1,38 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# macOS
+.DS_Store
+
+# EC2 backup (local only)
+ec2-backup/
+
+# AWS credentials
+*.pem
+
+# Model artifacts (generated, not committed)
+mac-adapter/
+mac-merged/
+mac-sanity-output/
+mac-test-split/
+r1-distill-llama3.2-mac-sanity/
+
+# EC2 model artifacts
+ec2/adapter/
+ec2/merged-model/
+ec2/checkpoints/
+ec2/test-split/
+
+# GGUF model files (large binaries)
+*.gguf
+
+# Evaluation outputs
+evaluation_results.json
